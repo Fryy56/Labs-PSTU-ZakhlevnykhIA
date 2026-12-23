@@ -11,6 +11,7 @@ if (DEFINED LABS_OVERRIDE)
     message(STATUS "Lab number overridden; using ${LAB_NUM}")
 else()
     file(GLOB LABS bachelor/sem1/informatics/*)
+    list(SORT LABS COMPARE NATURAL)
     list(GET LABS -1 LAST_LAB)
 
     string(REGEX MATCH "lab([0-9]+)$" _ "${LAST_LAB}")

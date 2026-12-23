@@ -1,6 +1,6 @@
-if (${LAB_NUM} EQUAL 0)
+if (${LAB_NUM} EQUAL 11)
     set(LABS_INCLUDE_DIRS
-        src
+        include/
     )
 else()
     set(LABS_INCLUDE_DIRS "")
